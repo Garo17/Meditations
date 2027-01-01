@@ -1,6 +1,16 @@
 # Meditations for Windows
 
-Double-click **Meditations.exe** in a writable folder on Windows 10 or 11 (x64). The app runs offline. It creates `Data\Meditations.sqlite3` next to the executable on first launch. For a portable copy, close the app before moving it and its Data folder together. The [Centralised Launcher](#centralised-launcher) installation uses a fixed path.
+Meditations is an offline personal wiki for Windows. You write notes as pages, link related pages together and search across them. You can keep a journal, a book catalogue and research for a novel in separate [subwikis](#subwikis) within one library on your computer.
+
+For example, you might link to `[[The Hobbit]]` whenever you mention the book in your reading journal. The book’s page automatically lists those entries under **Linked from**, so you can revisit what you thought of it each time you read it.
+
+## Getting started
+
+Double-click **Meditations.exe** in a writable folder on Windows 10 or 11 (x64). On first launch, Meditations creates `Data\Meditations.sqlite3` next to the executable.
+
+Press **Ctrl+N** to [write your first page](#writing). Type `[[Page title]]` to [link to another page](#wiki-links-and-headings), then choose **Done**. If the page doesn’t exist yet, click the red link to start writing it.
+
+For a portable copy, close the app before moving it and its Data folder together. The [Centralised Launcher](#centralised-launcher) installation uses a fixed path.
 
 See [Meditations ideas](IDEAS.md) for proposed features.
 
