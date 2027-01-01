@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Bring browser pages into Meditations</title>
+<style>
+body {font:17px/1.65 "Segoe UI",sans-serif;color:#303931;background:#fffefa;max-width:610px;margin:10vh auto;padding:22px}
+h1 {font:38px/1.2 Georgia,serif;color:#24352b} button {padding:12px 20px;background:#315b4a;color:#fff;border:0;border-radius:8px;font:600 16px "Segoe UI",sans-serif;cursor:pointer}button:disabled{opacity:.65}#message{color:#315b4a}
+</style>
+</head>
+<body>
+<main>
+<h1>Meditations has moved to Windows</h1>
+<p>Open <strong>Meditations.exe</strong> to write and read. Use this page once if you saved articles in the earlier browser edition.</p>
+<p>In the browser profile you used for those articles, export the saved pages and revision history. Then open <strong>Settings → Import backup</strong> in the Windows app and choose your JSON file.</p>
+<button id="export">Export browser wiki</button>
+<p role="status" id="message">This export leaves the original browser data in place.</p>
+</main>
+<script>
+const button=document.getElementById("export"), message=document.getElementById("message");
+button.onclick=()=>{
+  button.disabled=true;
+  const done=s=>{button.disabled=false;message.textContent=s};
+  const request=indexedDB.open("meditations-local-wiki");
+  request.onupgradeneeded=()=>request.transaction.abort();
+  request.onerror=()=>done("No accessible wiki in this browser profile. Try the browser and profile you used to write your pages.");
+  request.onsuccess=()=>{
+    const database=request.result;
+    if(!database.objectStoreNames.contains("history")){database.close();done("No saved history found.");return}
+    const read=database.transaction("history","readonly").objectStore("history").getAll();
+    read.onerror=()=>done("Could not read the browser history.");
+    read.onsuccess=()=>{
+      const revisions=read.result;
+      if(!revisions.length){done("There are no saved pages to export.");return}
+      const backup=JSON.stringify({format:"meditations-1",exported:new Date().toISOString(),revisions},null,2);
+      const a=document.createElement("a");
+      a.href=URL.createObjectURL(new Blob([backup],{type:"application/json"}));
+      a.download="Meditations-browser-backup.json";
+      a.click();
+      setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+      done("Export prepared with "+revisions.length+" revisions. Keep this file private. It includes trashed pages.");
+    };
+    database.close();
+  };
+};
+</script>
+</body>
+</html>

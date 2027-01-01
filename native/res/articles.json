@@ -1,0 +1,76 @@
+[
+  {
+    "id": "commonplace",
+    "title": "A Commonplace Book",
+    "tags": [
+      "Reading",
+      "Ideas"
+    ],
+    "body": "A place for borrowed ideas and the questions they leave behind. A useful entry has three parts.\n\n- A passage worth returning to, with the author and page number.\n- The thought that made me put the book down.\n- A link to another note that now looks a little different.\n\n## This week\n\nI’m keeping an index on the last page of my paper notebook. Each evening, I’ll copy one useful thought here and link it to my [[Reading List]]."
+  },
+  {
+    "id": "walk",
+    "title": "The Long Way Home",
+    "tags": [
+      "Ideas",
+      "Journal"
+    ],
+    "body": "On Fridays I take a different route home. The only rule is to turn down one street I haven’t walked before.\n\n## Things to revisit\n\n- The tiny secondhand bookshop behind the market\n- A row of lemon trees growing through an iron fence\n- The narrow path beside the railway, just before sunset\n\nI’m collecting small details from these walks in [[Field Notes]]."
+  },
+  {
+    "id": "solitude",
+    "title": "On Solitude",
+    "tags": [
+      "Philosophy",
+      "Mindfulness"
+    ],
+    "body": "I keep filling quiet moments with other people’s voices. Even the five minutes it takes to make coffee can turn into the first five minutes of a podcast.\n\n## An experiment\n\nLeave the headphones at home on the walk to the library. When I get there, write down the first question that comes to mind.\n\nSee also [[The Long Way Home]] and [[Morning Pages]]."
+  },
+  {
+    "id": "stoicism",
+    "title": "Notes on Stoicism",
+    "tags": [
+      "Philosophy",
+      "Reading"
+    ],
+    "body": "The part of Stoicism I keep returning to is the pause between an impression and a response.\n\n## Two columns\n\nWhen something difficult happens, divide a page down the middle. On the left, describe what happened in plain language. On the right, write what I can choose to do next.\n\n## A question for the evening\n\nWhat did I spend energy on today that was outside my influence?\n\nRelated notes — [[On Solitude]] and [[Reading List]]."
+  },
+  {
+    "id": "field",
+    "title": "Field Notes",
+    "tags": [
+      "Journal",
+      "Mindfulness"
+    ],
+    "body": "Small observations from familiar places. One sentence is enough.\n\n## By the river\n\n- A cormorant held its wings open on the piling until the last patch of morning sun disappeared.\n- The tide left a neat line of leaves along the bottom step.\n- Someone has been tying green ribbons to the bare branches near the bend.\n\n## At home\n\nFor about ten minutes after breakfast, the glass of water on my desk throws a second window onto the wall.\n\nAn ongoing exercise from [[The Art of Noticing]]."
+  },
+  {
+    "id": "reading",
+    "title": "Reading List",
+    "tags": [
+      "Reading"
+    ],
+    "favorite": true,
+    "body": "Books to read slowly, with a pencil nearby.\n\n## On the nightstand\n\n- **The Summer Book** — Tove Jansson\n- **Pilgrim at Tinker Creek** — Annie Dillard\n- **Meditations** — Marcus Aurelius\n\n## Up next\n\n- **A Field Guide to Getting Lost** — Rebecca Solnit\n- **The Living Mountain** — Nan Shepherd\n\nLonger thoughts belong in [[A Commonplace Book]] or [[Notes on Stoicism]]."
+  },
+  {
+    "id": "morning",
+    "title": "Morning Pages",
+    "tags": [
+      "Journal",
+      "Ideas"
+    ],
+    "body": "Before I look at my phone, I sit at the kitchen table with a notebook and a cup of coffee. The point is to follow a thought long enough to see where it goes.\n\n## Prompts for a slow start\n\n- What is still on my mind from yesterday?\n- What would make today feel well spent?\n- What can I see from this chair that I haven’t written about?\n\nThe last prompt grew into [[The Art of Noticing]]."
+  },
+  {
+    "id": "noticing",
+    "title": "The Art of Noticing",
+    "tags": [
+      "Mindfulness",
+      "Journal"
+    ],
+    "cover": true,
+    "favorite": true,
+    "body": "I’ve walked the same route to the park for nearly three years. This morning, for the first time, I noticed a small brass plaque at the foot of the old fig tree. It had been there since 1986.\n\n> What else have I walked past a hundred times without seeing?\n\n## A small daily practice\n\nOn my morning walk, I try to find three things worth writing down in my [[Field Notes]]. I give myself a different starting point each time.\n\n- **Look up.** Follow the line of a rooftop or the shape of a branch.\n- **Listen.** Pick out the quietest sound beneath the traffic.\n- **Stay a little longer.** See what changes in the space of a minute.\n\n## Why I write it down\n\nThere’s a difference between glancing at a tree and trying to describe the way its roots have lifted the pavement. As soon as I reach for the words, I find myself looking again.\n\nLately, a few of these observations have found their way into my [[Morning Pages]]. Yesterday I filled half a page trying to name the colour of the river just before it rained."
+  }
+]

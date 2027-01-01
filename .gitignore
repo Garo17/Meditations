@@ -1,0 +1,49 @@
+# Ignore new files by default. Data, Backups, To Import, local notes,
+# exports, builds and screenshots must stay out of the repository.
+*
+
+# Project documentation, migration tool and command client
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/IDEAS.md
+!/LICENSES.txt
+!/index.html
+!/wiki.ps1
+
+# Application and its embedded starter content
+!/native/
+!/native/*.cpp
+!/native/*.h
+!/native/*.inl
+!/native/build.cmd
+!/native/meditations.rc
+!/native/res/
+!/native/res/articles.json
+!/native/res/cover.jpg
+!/native/res/icons.h
+!/native/res/icons.png
+!/native/res/lucide.LICENSE
+!/native/res/meditations.ico
+
+# Bundled dependencies and their notices
+!/native/deps/
+!/native/deps/json.hpp
+!/native/deps/json.LICENSE
+!/native/deps/imgui/
+!/native/deps/imgui/*.cpp
+!/native/deps/imgui/*.h
+!/native/deps/imgui/LICENSE.txt
+!/native/deps/imgui/backends/
+!/native/deps/imgui/backends/*.cpp
+!/native/deps/imgui/backends/*.h
+!/native/deps/imgui/misc/
+!/native/deps/imgui/misc/cpp/
+!/native/deps/imgui/misc/cpp/*.cpp
+!/native/deps/imgui/misc/cpp/*.h
+
+# Test sources and runners
+!/tests/
+!/tests/*_check.inl
+!/tests/commands.ps1
+!/tests/run.ps1
